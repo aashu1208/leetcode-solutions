@@ -64,6 +64,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/aashu1208/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/aashu1208/leetcode-solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/aashu1208/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aashu1208/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Array
 |  |
 | ------- |
@@ -93,6 +94,7 @@
 | [0242-valid-anagram](https://github.com/aashu1208/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/aashu1208/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/aashu1208/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aashu1208/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
 | ------- |
