@@ -1,14 +1,14 @@
 # Write your MySQL query statement below
 SELECT DISTINCT num as ConsecutiveNums
-FROM (
+FROM(
+
 
     SELECT num,
-Lead(num, 1) OVER (ORDER BY id )as previous,
-Lead(num, 2) OVER (ORDER BY id) as next
-FROM Logs
+
+    LAG(num) OVER(ORDER BY id) as previous,
+    LEAD(num) OVER(ORDER BY id) as next
+
+    FROM Logs
 ) as t
-WHERE num = previous 
-AND num = next 
-
-
-
+WHERE num = previous
+AND num = next
