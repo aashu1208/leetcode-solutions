@@ -2,19 +2,16 @@
 SELECT Department,
        Employee,
        Salary
-FROM (select d.name as Department,
-              e.name as Employee,
-              e.salary as Salary,
 
-DENSE_RANK() OVER(PARTITION BY e.departmentId ORDER BY e.salary DESC)
-as rnk
-
-from Employee e
+FROM (SELECT 
+      d.name as Department,
+      e.name as Employee,
+      e.salary as Salary,
+      DENSE_RANK() OVER(PARTITION BY e.departmentId ORDER BY e.salary DESC) AS RNK
+FROM Employee e
 JOIN Department d
 ON e.departmentId = d.id
 
+      ) t
 
-
-) as t
-
-WHERE rnk = 1
+WHERE RNK = 1
