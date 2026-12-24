@@ -5,8 +5,8 @@ WITH CTE AS (
 
     SELECT num,
 
-           LAG(num, 1) OVER(ORDER BY id) as prev,
-           LEAD(num, 1) OVER(ORDER BY id) as next
+           LEAD(num, 1) OVER(ORDER BY id) as prev,
+           LEAD(num, 2) OVER(ORDER BY id) as next
     FROM Logs
 )
 
