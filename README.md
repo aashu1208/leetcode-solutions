@@ -144,4 +144,12 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/aashu1208/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/aashu1208/leetcode-solutions/tree/master/0338-counting-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/aashu1208/leetcode-solutions/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
