@@ -1,20 +1,20 @@
-
 class Solution:
     def subarraysWithKDistinct(self, nums: List[int], k: int) -> int:
 
         def atMost(k):
-
             freq = {}
             left = 0
             ans = 0
 
             for right in range(len(nums)):
-
                 num = nums[right]
-                freq[num] = freq.get(num, 0) + 1
+
+                if num in freq:
+                    freq[num] += 1
+                else:
+                    freq[num] = 1
 
                 while len(freq) > k:
-
                     left_num = nums[left]
                     freq[left_num] -= 1
 
