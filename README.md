@@ -78,6 +78,7 @@
 | [0169-majority-element](https://github.com/aashu1208/leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aashu1208/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0414-third-maximum-number](https://github.com/aashu1208/leetcode-solutions/tree/master/0414-third-maximum-number) |
+| [0992-subarrays-with-k-different-integers](https://github.com/aashu1208/leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1470-shuffle-the-array](https://github.com/aashu1208/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/aashu1208/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/aashu1208/leetcode-solutions/tree/master/1929-concatenation-of-array) |
@@ -98,6 +99,7 @@
 | [0242-valid-anagram](https://github.com/aashu1208/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/aashu1208/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/aashu1208/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0992-subarrays-with-k-different-integers](https://github.com/aashu1208/leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1796-second-largest-digit-in-a-string](https://github.com/aashu1208/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
@@ -127,6 +129,7 @@
 | [0229-majority-element-ii](https://github.com/aashu1208/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/aashu1208/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/aashu1208/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0992-subarrays-with-k-different-integers](https://github.com/aashu1208/leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -152,4 +155,8 @@
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/aashu1208/leetcode-solutions/tree/master/0338-counting-bits) |
+## Sliding Window
+|  |
+| ------- |
+| [0992-subarrays-with-k-different-integers](https://github.com/aashu1208/leetcode-solutions/tree/master/0992-subarrays-with-k-different-integers) |
 <!---LeetCode Topics End-->
